@@ -1,0 +1,29 @@
+# 音声と個人情報はリポジトリに入れない
+data/audio/
+data/private/
+data/demo/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.opus
+
+# 結果（匿名化した結果だけを公開したい場合は、個別に git add -f する）
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
